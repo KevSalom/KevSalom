@@ -11,8 +11,9 @@ At Liventi, I migrated an online store to Next.js, connected it to four physical
 - **AI & automation:** OpenRouter, OpenAI, Gemini, LangChain, LangGraph, n8n, Airtable, Dropbox. I work with image generation, tool calling, and retrieval-augmented generation (RAG).
 - **Deployment & integrations:** Docker, Vercel, Sentry, Stripe, PayPal, Clerk, Cloudinary
 
-## 📌 Projects
+## 📌 Personal projects
 
+- [**Inglés al Grano**](https://kevinsalom.com/project/Ingl%C3%A9s%20al%20Grano) · An app for Spanish speakers to practice speaking, writing, and listening in English, with feedback in Spanish. Built with Astro, React, and FastAPI. [Source code](https://github.com/KevSalom/ingles-al-grano)
 - [**My Brain LM**](https://github.com/KevSalom/my-brain-lm) · Chat with your documents using hybrid keyword and semantic search. Built with FastAPI and ChromaDB.
 - [**Expensy**](https://github.com/KevSalom/expensy) · Log and query expenses in plain language with tools that read from and write to Airtable. Includes an experimental LangGraph supervisor.
 
