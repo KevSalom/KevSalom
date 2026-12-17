@@ -1,42 +1,19 @@
-# 👋 Hi, I'm Kevin Salom
+# Hi, I'm Kevin Salom 👋
 
-**Full Stack Developer** & **MD** — Building web experiences that convert.
+I'm a full-stack developer with a background in medicine. I build web apps, e-commerce integrations, and AI workflows that take repetitive work off people's plates.
 
----
+At Liventi, I migrated an online store to Next.js, connected it to four physical stores, and built a React + Python platform to automate product image generation and track the cost and outcome of each run.
 
-## 🛠 Tech Stack
+## 🛠️ What I work with
 
-**Frontend:** Next.js · React · Astro · TypeScript · Tailwind CSS
+- **Web:** TypeScript, React, Next.js, Astro, Tailwind CSS, technical SEO
+- **APIs & data:** Python, FastAPI, Node.js, Express, NestJS, GraphQL, Drizzle ORM, PostgreSQL, SQLite, MongoDB
+- **AI & automation:** OpenRouter, OpenAI, Gemini, LangChain, LangGraph, n8n, Airtable, Dropbox. I work with image generation, tool calling, and retrieval-augmented generation (RAG).
+- **Deployment & integrations:** Docker, Vercel, Sentry, Stripe, PayPal, Clerk, Cloudinary
 
-**Backend:** Node.js · Express · NestJS · Drizzle ORM · PostgreSQL
+## 📌 Projects
 
-**Tools & AI:** n8n · OpenAI · Gemini · Langchain · Langgraph · GraphQL
+- [**My Brain LM**](https://github.com/KevSalom/my-brain-lm) · Chat with your documents using hybrid keyword and semantic search. Built with FastAPI and ChromaDB.
+- [**Expensy**](https://github.com/KevSalom/expensy) · Log and query expenses in plain language with tools that read from and write to Airtable. Includes an experimental LangGraph supervisor.
 
-**Other:** Stripe · PayPal · Clerk · Vercel · Cloudinary · Sentry · SQLite · MongoDB · Airtable
-
----
-
-## 💼 Experience
-
-**Liventi Inc.** — Sole Web Developer & IT (2023 - Present)
-
-- 🚀 Tripled sales in 8 months migrating from Wix to Next.js (SSG + ISR + on-demand revalidation)
-- 🔄 Built real-time sync system between e-commerce and 4 physical stores
-- 🤖 Created AI-powered automation workflows (n8n + OpenAI/Gemini) integrating Gmail, Airtable, and inventory management
-
----
-
-## 📚 Currently Learning
-
-Exploring **AI Agents** & **Automation** with Langchain, Langgraph and n8n. Building personal projects to apply these technologies in real-world scenarios.
-
----
-
-## 📬 Contact
-
-- **LinkedIn:** [linkedin.com/in/kevinsalom](https://www.linkedin.com/in/kevin-salom-465aa2154)
-- **Email:** kevsaloms@gmail.com
-
----
-
-*I don't just write code — I solve problems.*
+[LinkedIn](https://www.linkedin.com/in/kevin-salom-465aa2154)
